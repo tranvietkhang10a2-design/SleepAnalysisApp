@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="🏠 Trang chủ"/>
+
+    <item
+        android:id="@+id/nav_tracking"
+        android:title="🌙 Theo dõi giấc ngủ"/>
+
+    <item
+        android:id="@+id/nav_report"
+        android:title="📊 Báo cáo thống kê"/>
+    <item
+        android:id="@+id/nav_statistics"
+        android:title="Số liệu thống kê"
+        android:icon="@android:drawable/ic_menu_sort_by_size"/>
+    <item
+        android:id="@+id/nav_schedule"
+        android:title="Lập lịch ngủ"
+        android:icon="@android:drawable/ic_menu_my_calendar">
+
+    </item>
+    <item
+        android:id="@+id/nav_logout"
+        android:title="🚪 Đăng xuất"
+        android:icon="@android:drawable/ic_lock_power_off"/>
+</menu>

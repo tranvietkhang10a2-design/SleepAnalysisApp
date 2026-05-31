@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "94619448844",
+    "project_id": "sleepanalysisapp-554b7",
+    "storage_bucket": "sleepanalysisapp-554b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94619448844:android:a6514a6b57d11ae930e029",
+        "android_client_info": {
+          "package_name": "com.example.sleepanalysisapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaBo8dynJDPoZzTf20dV3CwrOmpsHL_pY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

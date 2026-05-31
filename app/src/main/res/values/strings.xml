@@ -1,0 +1,11 @@
+<resources>
+
+    <string name="app_name">
+        SleepAnalysisApp
+    </string>
+
+    <string name="default_web_client_id">
+        94619448844-gbg5038r6mf5se5vadsaa3our68bo06e.apps.googleusercontent.com
+    </string>
+
+</resources>
